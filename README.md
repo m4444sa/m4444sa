@@ -2,7 +2,7 @@
 
 <p align="center">
   Electrical Engineering student at the University of Belgrade<br>
-  Interested in machine learning, signal processing, and biomedical AI<br>
+  Interested in machine learning and signal processing<br>
   Features my school and personal projects
 </p>
 
